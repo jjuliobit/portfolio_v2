@@ -178,12 +178,33 @@ export const profiles: Record<ProfileKey, ProfileData> = {
       { title: { pt: "Especificações", en: "Specifications" }, items: ["OpenSpec", "Spec-Driven Development", "Evals", "Traceability"] },
     ],
     projects: [
-      { title: "Ops Agent Network", description: { pt: "Rede de agentes para triagem e execução de rotinas operacionais.", en: "Agent network for triaging and executing operational routines." }, tech: ["AI Agents", "MCP", "TypeScript"] },
-      { title: "n8n Revenue Flow", description: { pt: "Automação de leads, enriquecimento e follow-up multicanal.", en: "Lead enrichment and multichannel follow-up automation." }, tech: ["n8n", "Webhooks", "CRM"] },
-      { title: "Knowledge Navigator", description: { pt: "Assistente RAG com fontes, permissões e avaliação contínua.", en: "RAG assistant with sources, permissions and continuous evaluation." }, tech: ["RAG", "Vector DB", "Evals"] },
-      { title: "MCP Control Plane", description: { pt: "Catálogo seguro de ferramentas MCP para equipes.", en: "Secure catalog of MCP tools for teams." }, tech: ["MCP", "OAuth", "Node.js"] },
-      { title: "Spec Agent", description: { pt: "Agente que transforma objetivos em especificações implementáveis.", en: "Agent turning goals into implementation-ready specifications." }, tech: ["OpenSpec", "Agents", "Git"] },
-      { title: "Support Autopilot", description: { pt: "Triagem inteligente com contexto, SLA e revisão humana.", en: "Intelligent support triage with context, SLA and human review." }, tech: ["n8n", "LLM", "PostgreSQL"] },
+      {
+        title: "Harness",
+        description: {
+          pt: "O colete salva-vidas do seu agente: skills, rules, MCPs e contexto organizado para a IA trabalhar com endpoints, dados e regras de negócio reais, com menos alucinações e retrabalho.",
+          en: "The safety harness for your agent: skills, rules, MCPs, and organized context that keep AI grounded in real endpoints, data, and business rules, reducing hallucinations and rework.",
+        },
+        tech: ["Agent Skills", "Rules", "MCPs", "Context Engineering"],
+        private: true,
+      },
+      {
+        title: "Spec-Driven Development",
+        description: {
+          pt: "A especificação vem antes do código: primeiro definimos o que construir e os critérios de aceite; depois, como implementar. Isso reduz surpresas na revisão e mantém pessoas e agentes alinhados.",
+          en: "The specification comes before the code: first we define what to build and its acceptance criteria, then how to implement it. This reduces review surprises and keeps people and agents aligned.",
+        },
+        tech: ["Specifications", "Acceptance Criteria", "Traceability", "AI Agents"],
+        private: true,
+      },
+      {
+        title: "OpenSpec",
+        description: {
+          pt: "Um contrato aberto entre Produto, Desenvolvimento e agentes. Specs legíveis, versionadas e vivas preservam requisitos, orientam a execução e evitam mudanças inventadas durante o desenvolvimento.",
+          en: "An open contract between Product, Development, and agents. Readable, versioned, living specs preserve requirements, guide execution, and prevent invented changes during development.",
+        },
+        tech: ["OpenSpec", "Git", "Product", "Engineering"],
+        private: true,
+      },
     ],
     timeline: [
       { type: { pt: "Especialização", en: "Specialization" }, title: { pt: "Automação Inteligente", en: "Intelligent Automation" }, description: { pt: "Workflows conectando sistemas e pessoas.", en: "Workflows connecting systems and people." }, points: [{ pt: "n8n e integrações", en: "n8n and integrations" }, { pt: "Orquestração de processos", en: "Process orchestration" }] },
@@ -220,16 +241,37 @@ export const profiles: Record<ProfileKey, ProfileData> = {
       { title: { pt: "Ferramentas", en: "Tools" }, items: ["Git", "GitHub", "Bitbucket", "Docker", "Figma", "Jira", "OpenSpec"] },
     ],
     projects: [
-      { title: "Neon Commerce", description: { pt: "Plataforma headless de comércio com checkout otimizado.", en: "Headless commerce platform with optimized checkout." }, tech: ["Next.js", "Nest.js", "PostgreSQL"] },
-      { title: "Orbit Finance", description: { pt: "Dashboard financeiro em tempo real com controle de acesso.", en: "Real-time financial dashboard with access control." }, tech: ["React", "Node.js", "MongoDB"] },
-      { title: "Flow Board", description: { pt: "Gestão colaborativa de projetos com atualizações ao vivo.", en: "Collaborative project management with live updates." }, tech: ["Next.js", "WebSocket", "Docker"] },
-      { title: "Health Connect", description: { pt: "Portal seguro para agendamentos e prontuários.", en: "Secure portal for appointments and medical records." }, tech: ["Laravel", "MySQL", "React"] },
-      { title: "Dev Pulse API", description: { pt: "API de métricas de engenharia com arquitetura modular.", en: "Engineering metrics API with modular architecture." }, tech: ["Nest.js", "PostgreSQL", "OpenAPI"] },
-      { title: "Design Core", description: { pt: "Design system acessível, documentado e testado.", en: "Accessible, documented and tested design system." }, tech: ["React", "Storybook", "Playwright"] },
+      {
+        title: "Plataforma SaaS de Liquidez DeFi",
+        description: {
+          pt: "Plataforma Full Stack multi-chain para gerenciar posições de liquidez em protocolos DeFi. Consolida ativos, métricas on-chain e operações de Swap e Claim em dashboards em tempo real, com conexão de carteiras Web3 e assinaturas recorrentes via Stripe.",
+          en: "Multi-chain Full Stack platform for managing liquidity positions across DeFi protocols. It consolidates assets, on-chain metrics, and Swap and Claim operations in real-time dashboards, with Web3 wallet connections and recurring Stripe subscriptions.",
+        },
+        tech: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Node.js", "Solidity", "Hardhat", "Ethers.js", "Stripe", "MetaMask", "WalletConnect", "Uniswap Wallet", "Git"],
+        private: true,
+      },
     ],
     timeline: [
       { type: { pt: "Fundação", en: "Foundation" }, title: { pt: "Qualidade de Software", en: "Software Quality" }, description: { pt: "Visão sistêmica construída em QA.", en: "Systems thinking built through QA." }, points: [{ pt: "Testes e requisitos", en: "Testing and requirements" }, { pt: "APIs e bancos de dados", en: "APIs and databases" }] },
-      { type: { pt: "Objetivo", en: "Goal" }, title: { pt: "Full Stack Developer", en: "Full Stack Developer" }, description: { pt: "Construindo produtos completos com qualidade desde o design.", en: "Building complete products with quality from design onward." }, points: [{ pt: "Front-end moderno", en: "Modern front-end" }, { pt: "Back-end escalável", en: "Scalable back-end" }] },
+      {
+        type: { pt: "Projeto Pessoal", en: "Personal Project" },
+        title: { pt: "SaaS para Gestão de Liquidez DeFi Multi-Chain", en: "Multi-Chain DeFi Liquidity Management SaaS" },
+        description: {
+          pt: "Desenvolvimento ponta a ponta de uma plataforma escalável para consolidar e gerenciar posições de liquidez.",
+          en: "End-to-end development of a scalable platform for consolidating and managing liquidity positions.",
+        },
+        points: [
+          { pt: "Front-end responsivo com Next.js, React, TypeScript e Tailwind CSS", en: "Responsive front end with Next.js, React, TypeScript, and Tailwind CSS" },
+          { pt: "Back-end Node.js para regras de negócio, integrações blockchain e processamento de dados on-chain", en: "Node.js back end for business rules, blockchain integrations, and on-chain data processing" },
+          { pt: "Smart Contracts em Solidity para Swap e Claim de Rewards", en: "Solidity smart contracts for Swap and Reward Claims" },
+          { pt: "Integração com Uniswap V3/V4 e PancakeSwap V3 para gestão de posições, liquidez, taxas e métricas de pools", en: "Uniswap V3/V4 and PancakeSwap V3 integrations for position, liquidity, fee, and pool metric management" },
+          { pt: "Integração Web3 com Ethers.js, MetaMask, WalletConnect e Uniswap Wallet", en: "Web3 integration with Ethers.js, MetaMask, WalletConnect, and Uniswap Wallet" },
+          { pt: "Dashboards com TVL, APR, APY, PnL, Impermanent Loss, Fees e desempenho em tempo real", en: "Real-time dashboards for TVL, APR, APY, PnL, Impermanent Loss, Fees, and position performance" },
+          { pt: "Assinaturas SaaS, checkout e controle de acesso implementados com Stripe", en: "SaaS subscriptions, checkout, and access control implemented with Stripe" },
+          { pt: "Suporte a Ethereum, Arbitrum, Base, Polygon, Optimism, BNB Chain e Avalanche via RPC", en: "Support for Ethereum, Arbitrum, Base, Polygon, Optimism, BNB Chain, and Avalanche via RPC providers" },
+          { pt: "Arquitetura modular e componentes reutilizáveis para escalabilidade e manutenção", en: "Modular architecture and reusable components for scalability and maintainability" },
+        ],
+      },
     ],
     stats: [
       { value: 12, suffix: "+", label: { pt: "Projetos", en: "Projects" } },

@@ -303,7 +303,11 @@ export function PortfolioPage({ profileKey }: { profileKey: ProfileKey }) {
       </section>
 
       <section id="projects" className="content-section">
-        <SectionTitle index="03" title={getText(ui.common.projects, lang)} subtitle="PROJECT_ARCHIVE" />
+        <SectionTitle
+          index="03"
+          title={getText(profile.key === "ai" ? { pt: "Métodos de Trabalho", en: "Working Methods" } : ui.common.projects, lang)}
+          subtitle={profile.key === "ai" ? "AI_PLAYBOOK" : "PROJECT_ARCHIVE"}
+        />
         <div className="projects-grid">
           {profile.projects.map((project, index) => (
             <Reveal key={project.title} delay={(index % 3) * 0.08}>
@@ -314,7 +318,7 @@ export function PortfolioPage({ profileKey }: { profileKey: ProfileKey }) {
                   <ProfileIcon />
                 </div>
                 <div className="project-body">
-                  <span className="card-tag">// CASE_STUDY</span>
+                  <span className="card-tag">{profile.key === "ai" ? "// PLAYBOOK" : "// CASE_STUDY"}</span>
                   <h3>{project.title}</h3>
                   <p>{getText(project.description, lang)}</p>
                   <div className="tech-list">{project.tech.map((tech) => <span key={tech}>{tech}</span>)}</div>
