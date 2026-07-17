@@ -1,9 +1,0 @@
-JULIO ROCHA — CURRÍCULO / RÉSUMÉ
-
-Arquivo temporário do portfólio.
-Substitua este documento pelos currículos finais:
-
-- public/julio-rocha-cv-pt.pdf
-- public/julio-rocha-cv-en.pdf
-
-Atualize também o link de download em components/portfolio-page.tsx.

@@ -292,5 +292,5 @@ export const personalLinks = {
   whatsapp: "https://wa.me/5541991021197",
   email: "stenghelj@gmail.com",
   github: "https://github.com/",
-  cv: "/julio-rocha-cv.txt",
+  cv: "/curriculo17_07_2026.pdf",
 };
