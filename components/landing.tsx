@@ -2,17 +2,17 @@
 
 import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
-import { ArrowUpRight, Bot, Braces, ShieldCheck } from "lucide-react";
+import { ArrowUpRight, Braces, ShieldCheck } from "lucide-react";
 import { CyberBackground } from "@/components/cyber-background";
 import { LanguageToggle, useLanguage } from "@/components/language-provider";
 import { getText, profiles, type ProfileKey, ui } from "@/data/portfolio";
 
-const icons = { qa: ShieldCheck, ai: Bot, dev: Braces };
+const icons = { qa: ShieldCheck, dev: Braces };
 
 export function Landing() {
   const { lang } = useLanguage();
   const reduceMotion = useReducedMotion();
-  const keys: ProfileKey[] = ["qa", "ai", "dev"];
+  const keys: ProfileKey[] = ["qa", "dev"];
 
   return (
     <main className="landing">
@@ -46,7 +46,7 @@ export function Landing() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: index * 0.14, duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
             >
-              <div className="gate-index">0{index + 1} / 03</div>
+              <div className="gate-index">0{index + 1} / 0{keys.length}</div>
               <div className="gate-copy-top">{getText(profile.eyebrow, lang)}</div>
               <div className="gate-visual">
                 <span className="hud-ring"><Icon size={34} /></span>
@@ -71,7 +71,7 @@ export function Landing() {
 
       <footer className="landing-footer">
         <span>© 2026 JULIO ROCHA</span>
-        <span>QA // AI // FULL STACK</span>
+        <span>QA // FULL STACK</span>
       </footer>
     </main>
   );

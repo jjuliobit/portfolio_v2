@@ -1,5 +1,6 @@
 export type Lang = "pt" | "en";
-export type ProfileKey = "qa" | "ai" | "dev";
+export type ProfileKey = "qa" | "dev";
+// "ai" desativado por enquanto — reative o bloco abaixo e inclua "ai" em ProfileKey quando for usar.
 
 type Localized = { pt: string; en: string };
 
@@ -154,6 +155,7 @@ export const profiles: Record<ProfileKey, ProfileData> = {
       { value: 3, suffix: "+", label: { pt: "Anos de experiência", en: "Years of experience" } },
     ],
   },
+  /*
   ai: {
     key: "ai",
     code: "AI.02",
@@ -217,9 +219,10 @@ export const profiles: Record<ProfileKey, ProfileData> = {
       { value: 200, suffix: "h", label: { pt: "Horas economizadas", en: "Hours saved" } },
     ],
   },
+  */
   dev: {
     key: "dev",
-    code: "DEV.03",
+    code: "DEV.02",
     color: "#00F5FF",
     secondary: "#FF007F",
     role: { pt: "Full Stack Developer", en: "Full Stack Developer" },

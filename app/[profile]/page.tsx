@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import { PortfolioPage } from "@/components/portfolio-page";
 import type { ProfileKey } from "@/data/portfolio";
 
-const profileKeys: ProfileKey[] = ["qa", "ai", "dev"];
+const profileKeys: ProfileKey[] = ["qa", "dev"];
 
 export function generateStaticParams() {
   return profileKeys.map((profile) => ({ profile }));
