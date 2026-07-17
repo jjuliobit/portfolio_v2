@@ -318,10 +318,12 @@ export function PortfolioPage({ profileKey }: { profileKey: ProfileKey }) {
                   <h3>{project.title}</h3>
                   <p>{getText(project.description, lang)}</p>
                   <div className="tech-list">{project.tech.map((tech) => <span key={tech}>{tech}</span>)}</div>
-                  <div className="project-actions">
-                    <a href={personalLinks.github} target="_blank" rel="noreferrer"><Code2 size={16} /> {getText(ui.common.github, lang)}</a>
-                    <a href="https://example.com/" target="_blank" rel="noreferrer" aria-label={`${project.title} demo`}><ArrowUpRight size={16} /> {getText(ui.common.demo, lang)}</a>
-                  </div>
+                  {!project.private && (
+                    <div className="project-actions">
+                      <a href={personalLinks.github} target="_blank" rel="noreferrer"><Code2 size={16} /> {getText(ui.common.github, lang)}</a>
+                      <a href="https://example.com/" target="_blank" rel="noreferrer" aria-label={`${project.title} demo`}><ArrowUpRight size={16} /> {getText(ui.common.demo, lang)}</a>
+                    </div>
+                  )}
                 </div>
               </motion.article>
             </Reveal>

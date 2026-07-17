@@ -18,6 +18,7 @@ export interface ProfileData {
     title: string;
     description: Localized;
     tech: string[];
+    private?: boolean;
   }[];
   timeline: {
     type: Localized;
@@ -101,16 +102,50 @@ export const profiles: Record<ProfileKey, ProfileData> = {
       { title: { pt: "Processos", en: "Processes" }, items: ["Jira", "Agile", "OpenSpec", "Spec-Driven Development"] },
     ],
     projects: [
-      { title: "Pulse QA Engine", description: { pt: "Framework E2E escalável com relatórios e execução paralela.", en: "Scalable E2E framework with reports and parallel execution." }, tech: ["Playwright", "TypeScript", "GitHub Actions"] },
-      { title: "API Sentinel", description: { pt: "Monitoramento e testes de contrato para APIs críticas.", en: "Contract testing and monitoring for critical APIs." }, tech: ["Postman", "Newman", "OpenAPI"] },
-      { title: "Quality Command Center", description: { pt: "Dashboard de qualidade, cobertura, falhas e tendências.", en: "Quality dashboard for coverage, failures and trends." }, tech: ["Next.js", "SQL", "Charts"] },
-      { title: "Spec Trace", description: { pt: "Rastreabilidade entre requisitos, specs e cenários de teste.", en: "Traceability between requirements, specs and test scenarios." }, tech: ["OpenSpec", "BDD", "Node.js"] },
-      { title: "Visual Guard", description: { pt: "Regressão visual automatizada para design systems.", en: "Automated visual regression for design systems." }, tech: ["Playwright", "Storybook", "Docker"] },
-      { title: "Data Forge QA", description: { pt: "Geração segura de massas de teste reproduzíveis.", en: "Safe generation of reproducible test datasets." }, tech: ["Node.js", "Faker", "PostgreSQL"] },
+      {
+        title: "Turismo Pago",
+        description: {
+          pt: "Plataforma proprietária de pagamentos. Execução de testes manuais em fluxos críticos, validação de APIs REST com Postman e testes funcionais, exploratórios e de regressão. Registro e validação de bugs no Jira e homologação antes das liberações.",
+          en: "Proprietary payment platform. Manual testing of critical flows, REST API validation with Postman, and functional, exploratory, and regression testing. Bug tracking and validation in Jira, plus release acceptance testing.",
+        },
+        tech: ["Postman", "REST API", "Jira", "Testes Manuais"],
+        private: true,
+      },
+      {
+        title: "Portal BRT",
+        description: {
+          pt: "Plataforma B2B para agências de turismo. Planejamento, criação e execução de casos de teste nos módulos de hotéis, voos, carros, rodoviário e seguros, com validação de regras de negócio, regressão e homologação de novas funcionalidades.",
+          en: "B2B platform for travel agencies. Test case planning, design, and execution across hotels, flights, car rental, bus travel, and insurance modules, including business rule validation, regression testing, and feature acceptance.",
+        },
+        tech: ["Testes Funcionais", "Regressão", "Casos de Teste", "Homologação"],
+        private: true,
+      },
+      {
+        title: "Nexxus",
+        description: {
+          pt: "Plataforma para gestão de viagens corporativas (TMC). Desenvolvimento e manutenção de testes E2E com Cypress, automação dos principais fluxos e validação funcional, de regressão, de APIs e de integrações nos módulos de turismo.",
+          en: "Corporate travel management platform (TMC). Development and maintenance of Cypress E2E tests, automation of key flows, and functional, regression, API, and integration validation across travel modules.",
+        },
+        tech: ["Cypress", "E2E", "REST API", "Automação"],
+        private: true,
+      },
     ],
     timeline: [
-      { type: { pt: "Experiência", en: "Experience" }, title: { pt: "QA Tester", en: "QA Tester" }, description: { pt: "Qualidade de ponta a ponta em produtos digitais.", en: "End-to-end quality for digital products." }, points: [{ pt: "Testes funcionais e automação", en: "Functional testing and automation" }, { pt: "APIs, dados e análise de requisitos", en: "APIs, data and requirements analysis" }, { pt: "Metodologias ágeis", en: "Agile methodologies" }] },
-      { type: { pt: "Evolução", en: "Evolution" }, title: { pt: "Quality Engineering", en: "Quality Engineering" }, description: { pt: "Qualidade integrada à arquitetura e ao ciclo de entrega.", en: "Quality embedded in architecture and delivery." }, points: [{ pt: "Shift-left e prevenção", en: "Shift-left and prevention" }, { pt: "Especificações executáveis", en: "Executable specifications" }] },
+      {
+        type: { pt: "Experiência", en: "Experience" },
+        title: { pt: "QA Tester — Grupo BRT", en: "QA Tester — Grupo BRT" },
+        description: {
+          pt: "Atuação em plataformas de pagamentos, turismo B2B e gestão de viagens corporativas.",
+          en: "Quality assurance across payment, B2B travel, and corporate travel management platforms.",
+        },
+        points: [
+          { pt: "Testes manuais, funcionais, exploratórios e de regressão", en: "Manual, functional, exploratory, and regression testing" },
+          { pt: "Automação E2E com Cypress e validação de APIs REST com Postman", en: "Cypress E2E automation and REST API validation with Postman" },
+          { pt: "Criação e execução de casos de teste e validação de regras de negócio", en: "Test case design and execution, plus business rule validation" },
+          { pt: "Gestão de bugs no Jira e homologação antes das releases", en: "Bug management in Jira and acceptance testing before releases" },
+          { pt: "Colaboração contínua com as equipes de Desenvolvimento e Produto", en: "Ongoing collaboration with Development and Product teams" },
+        ],
+      },
     ],
     stats: [
       { value: 24, suffix: "+", label: { pt: "Projetos testados", en: "Projects tested" } },
