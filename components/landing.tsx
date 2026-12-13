@@ -18,7 +18,7 @@ export function Landing() {
     <main className="landing">
       <CyberBackground />
       <header className="landing-topbar">
-        <Link href="/" className="brand" aria-label="Julio Rocha home">
+        <Link href="/" className="brand" aria-label="Julio Rispoli home">
           JR<span>//</span>
         </Link>
         <div className="system-label">
@@ -29,7 +29,7 @@ export function Landing() {
       </header>
 
       <div className="landing-heading">
-        <span>JULIO ROCHA // PORTFOLIO_OS</span>
+        <span>JULIO RISPOLI // PORTFOLIO_OS</span>
         <h1>{getText(ui.common.selectPath, lang)}</h1>
       </div>
 
@@ -60,7 +60,7 @@ export function Landing() {
                 <h2>{getText(profile.tagline, lang)}</h2>
                 <p>{getText(profile.intro, lang)}</p>
                 <Link href={`/${key}`} className="gate-link">
-                  {getText(ui.common.explore, lang)} <ArrowUpRight size={17} />
+                  {key === "qa" ? getText(ui.common.exploreQA, lang) : getText(ui.common.exploreProjects, lang)} <ArrowUpRight size={17} />
                 </Link>
               </div>
               <div className="gate-corners" aria-hidden="true" />
@@ -70,8 +70,8 @@ export function Landing() {
       </section>
 
       <footer className="landing-footer">
-        <span>© 2026 JULIO ROCHA</span>
-        <span>QA // FULL STACK</span>
+        <span>© 2026 JULIO RISPOLI</span>
+        <span>QA TESTER // FULL STACK</span>
       </footer>
     </main>
   );

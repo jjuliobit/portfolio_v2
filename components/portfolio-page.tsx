@@ -20,7 +20,7 @@ import {
   Workflow,
   X,
 } from "lucide-react";
-import { Whatsapp } from "@/components/brand-icons";
+import { LinkedIn, Whatsapp } from "@/components/brand-icons";
 import { CyberBackground } from "@/components/cyber-background";
 import { LanguageToggle, useLanguage } from "@/components/language-provider";
 import { getText, personalLinks, profiles, type ProfileKey, ui } from "@/data/portfolio";
@@ -214,7 +214,7 @@ export function PortfolioPage({ profileKey }: { profileKey: ProfileKey }) {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2, duration: 0.7 }}
           >
-            JULIO <span>ROCHA</span>
+            JULIO <span>RISPOLI</span>
           </motion.h1>
           <motion.h2
             initial={reduceMotion ? false : { opacity: 0 }}
@@ -239,7 +239,7 @@ export function PortfolioPage({ profileKey }: { profileKey: ProfileKey }) {
             transition={{ delay: 0.75 }}
           >
             <a className="cyber-button primary" href={personalLinks.whatsapp} target="_blank" rel="noreferrer"><Whatsapp size={18} /> {getText(ui.common.whatsapp, lang)}</a>
-            <a className="cyber-button" href={`mailto:${personalLinks.email}`}><Mail size={18} /> {getText(ui.common.email, lang)}</a>
+            <a className="cyber-button" href={personalLinks.linkedin} target="_blank" rel="noreferrer"><LinkedIn size={18} /> {getText(ui.common.linkedin, lang)}</a>
             <a className="cyber-button ghost" href={personalLinks.cv} download><Download size={18} /> {getText(ui.common.cv, lang)}</a>
           </motion.div>
         </motion.div>
@@ -265,9 +265,8 @@ export function PortfolioPage({ profileKey }: { profileKey: ProfileKey }) {
           <Reveal className="portrait-frame">
             <div className="portrait-placeholder">
               <div className="avatar-mark">JR</div>
-              <span>PORTRAIT_PLACEHOLDER</span>
             </div>
-            <div className="portrait-data"><span>ID: JR-2026</span><span>STATUS: ACTIVE</span></div>
+            <div className="portrait-data"><span>ID: JULIO RISPOLI</span><span>STATUS: ACTIVE</span></div>
           </Reveal>
           <Reveal className="about-card" delay={0.12}>
             <span className="card-tag">// PROFILE_DATA</span>
@@ -368,6 +367,7 @@ export function PortfolioPage({ profileKey }: { profileKey: ProfileKey }) {
             <p>{lang === "pt" ? "Envie uma mensagem para conversar sobre projetos, tecnologia ou oportunidades." : "Send a message to talk about projects, technology or opportunities."}</p>
             <div className="social-links">
               <a href={personalLinks.whatsapp} target="_blank" rel="noreferrer"><Whatsapp /> {getText(ui.common.whatsapp, lang)}</a>
+              <a href={personalLinks.linkedin} target="_blank" rel="noreferrer"><LinkedIn /> {getText(ui.common.linkedin, lang)}</a>
               <a href={`mailto:${personalLinks.email}`}><Mail /> {getText(ui.common.email, lang)}</a>
             </div>
           </Reveal>
@@ -384,7 +384,7 @@ export function PortfolioPage({ profileKey }: { profileKey: ProfileKey }) {
 
       <footer className="site-footer">
         <div className="brand">JR<span>//{profileKey.toUpperCase()}</span></div>
-        <p>© 2026 Julio Rocha</p>
+        <p>© 2026 Julio Rispoli</p>
         <p>{getText(ui.common.footer, lang)}</p>
       </footer>
     </main>

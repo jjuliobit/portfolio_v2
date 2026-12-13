@@ -8,9 +8,21 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const orbitron = Orbitron({ subsets: ["latin"], variable: "--font-orbitron" });
 
 export const metadata: Metadata = {
-  title: "Julio Rocha | QA · AI · Full Stack",
-  description: "Portfólio de Julio Rocha — QA Tester, AI Solutions Architect e Full Stack Developer.",
-  keywords: ["QA", "AI Agents", "n8n", "MCP", "Full Stack", "Next.js", "OpenSpec"],
+  title: "Julio Rispoli | QA Tester Pleno e Desenvolvedor Full Stack",
+  description: "Portfólio profissional de QA Tester Pleno, com experiência em testes de software, API REST, homologação, automação assistida por IA e desenvolvimento Full Stack.",
+  keywords: ["QA Tester", "Testes de Software", "API REST", "Automação de Testes", "Full Stack Developer", "Quality Assurance", "Julio Rispoli"],
+  openGraph: {
+    title: "Julio Rispoli | QA Tester Pleno e Desenvolvedor Full Stack",
+    description: "Portfólio profissional de QA Tester Pleno, com experiência em testes de software, API REST, homologação, automação assistida por IA e desenvolvimento Full Stack.",
+    type: "website",
+    locale: "pt_BR",
+    alternateLocale: "en_US",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Julio Rispoli | QA Tester Pleno e Desenvolvedor Full Stack",
+    description: "Portfólio profissional de QA Tester Pleno, com experiência em testes de software, API REST, homologação, automação assistida por IA e desenvolvimento Full Stack.",
+  },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
